@@ -1,0 +1,164 @@
+[
+  {
+    "id": "INT-101",
+    "title": "Frontend Web Development Intern",
+    "company": "KiranPay Labs",
+    "domain": "Frontend",
+    "location": "Bengaluru, India",
+    "workMode": "Hybrid",
+    "stipend": "₹18,000 / month",
+    "duration": "3 Months",
+    "deadline": "2027-01-20",
+    "skills": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Accessibility"
+    ],
+    "description": "Work with the core design-systems team to build responsive checkout components and improve keyboard navigation across merchant dashboards."
+  },
+  {
+    "id": "INT-102",
+    "title": "Backend API Engineering Intern",
+    "company": "FreightPulse Logistics",
+    "domain": "Backend",
+    "location": "Remote",
+    "workMode": "Remote",
+    "stipend": "₹22,000 / month",
+    "duration": "6 Months",
+    "deadline": "2027-01-25",
+    "skills": [
+      "Node.js",
+      "Express",
+      "SQLite",
+      "REST APIs"
+    ],
+    "description": "Help build and document shipment-tracking endpoints, write input validation middleware, and optimize database queries for regional hubs."
+  },
+  {
+    "id": "INT-103",
+    "title": "Data Science & Analytics Intern",
+    "company": "Verda Botanics",
+    "domain": "Data Science",
+    "location": "Mumbai, India",
+    "workMode": "Hybrid",
+    "stipend": "₹20,000 / month",
+    "duration": "4 Months",
+    "deadline": "2027-01-18",
+    "skills": [
+      "Python",
+      "Pandas",
+      "scikit-learn",
+      "SQL"
+    ],
+    "description": "Analyze customer retention cohorts, clean transactional datasets, and present weekly churn insights to the growth and CRM teams."
+  },
+  {
+    "id": "INT-104",
+    "title": "UI/UX Design Intern",
+    "company": "NavaHealth Digital",
+    "domain": "Design",
+    "location": "Remote",
+    "workMode": "Remote",
+    "stipend": "₹15,000 / month",
+    "duration": "3 Months",
+    "deadline": "2027-01-30",
+    "skills": [
+      "Figma",
+      "Wireframing",
+      "WCAG AA",
+      "Prototyping"
+    ],
+    "description": "Design mobile-first appointment booking flows, conduct quick usability tests with patients, and maintain accessible color contrast tokens."
+  },
+  {
+    "id": "INT-105",
+    "title": "Cloud & DevOps Intern",
+    "company": "StackGrid Systems",
+    "domain": "DevOps",
+    "location": "Hyderabad, India",
+    "workMode": "On-site",
+    "stipend": "₹25,000 / month",
+    "duration": "6 Months",
+    "deadline": "2027-02-05",
+    "skills": [
+      "Linux",
+      "Docker",
+      "GitHub Actions",
+      "Bash"
+    ],
+    "description": "Assist with CI/CD pipeline automation, monitor staging container health, and document deployment runbooks for internal services."
+  },
+  {
+    "id": "INT-106",
+    "title": "Full-Stack JavaScript Intern",
+    "company": "CampusBridge EduTech",
+    "domain": "Full-Stack",
+    "location": "Noida, India",
+    "workMode": "Hybrid",
+    "stipend": "₹16,000 / month",
+    "duration": "4 Months",
+    "deadline": "2027-01-28",
+    "skills": [
+      "JavaScript",
+      "HTML/CSS",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "description": "Maintain student portal pages, build accessible form workflows, and connect frontend dashboards to REST endpoints."
+  },
+  {
+    "id": "INT-107",
+    "title": "Machine Learning Operations Intern",
+    "company": "AetherSense IoT",
+    "domain": "Data Science",
+    "location": "Pune, India",
+    "workMode": "On-site",
+    "stipend": "₹24,000 / month",
+    "duration": "6 Months",
+    "deadline": "2027-02-10",
+    "skills": [
+      "Python",
+      "NumPy",
+      "FastAPI",
+      "Model Evaluation"
+    ],
+    "description": "Build automated evaluation scripts for sensor anomaly models and package lightweight inference endpoints for edge devices."
+  },
+  {
+    "id": "INT-108",
+    "title": "Junior Accessibility & QA Intern",
+    "company": "CivicFlow Tech",
+    "domain": "Frontend",
+    "location": "Remote",
+    "workMode": "Remote",
+    "stipend": "₹14,000 / month",
+    "duration": "3 Months",
+    "deadline": "2027-01-22",
+    "skills": [
+      "Semantic HTML",
+      "ARIA",
+      "Keyboard Testing",
+      "CSS"
+    ],
+    "description": "Audit public-sector web portals for keyboard navigation, screen-reader labels, and responsive layout issues across mobile and tablet devices."
+  },
+  {
+    "id": "INT-109",
+    "title": "API Security & Testing Intern",
+    "company": "VaultLine FinTech",
+    "domain": "Backend",
+    "location": "Bengaluru, India",
+    "workMode": "Hybrid",
+    "stipend": "₹26,000 / month",
+    "duration": "6 Months",
+    "deadline": "2027-02-12",
+    "skills": [
+      "Express",
+      "Jest",
+      "SQL",
+      "HTTP Security"
+    ],
+    "description": "Write integration tests for payment APIs, verify rate-limiting rules, and ensure parameterized queries prevent injection bugs."
+  }
+]

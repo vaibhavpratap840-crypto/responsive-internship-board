@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Board — Find Accessible Tech Internships</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard and screen-reader users -->
+  <a class="skip-link" href="#main-content">Skip to internship listings</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Student Career Portal</p>
+        <h1>Responsive Internship Board</h1>
+        <p class="subtitle">
+          Browse verified tech internships across engineering, data science, and design.
+        </p>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="saved-toggle-btn" class="btn btn-outline" aria-pressed="false">
+          Saved (<span id="saved-count">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Filter & Search Controls -->
+    <section class="filters-panel" aria-labelledby="filter-heading">
+      <h2 id="filter-heading" class="sr-only">Search and filter internships</h2>
+      <form id="filter-form" class="filters-grid" novalidate>
+        <div class="field">
+          <label for="search-input">Search role, company, or skill</label>
+          <input
+            type="search"
+            id="search-input"
+            name="search"
+            placeholder="e.g., Node.js, Python, Remote, Bengaluru"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="field">
+          <label for="domain-select">Domain</label>
+          <select id="domain-select" name="domain">
+            <option value="all">All Domains</option>
+            <option value="Frontend">Frontend</option>
+            <option value="Backend">Backend</option>
+            <option value="Full-Stack">Full-Stack</option>
+            <option value="Data Science">Data Science</option>
+            <option value="Design">Design</option>
+            <option value="DevOps">DevOps</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="mode-select">Work Mode</label>
+          <select id="mode-select" name="workMode">
+            <option value="all">All Work Modes</option>
+            <option value="Remote">Remote</option>
+            <option value="Hybrid">Hybrid</option>
+            <option value="On-site">On-site</option>
+          </select>
+        </div>
+
+        <div class="field field-actions">
+          <button type="button" id="clear-filters-btn" class="btn btn-secondary">
+            Reset Filters
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Status Bar (Announced to screen readers on updates) -->
+    <div class="results-bar">
+      <p id="results-status" role="status" aria-live="polite">
+        Loading internships...
+      </p>
+      <button type="button" id="simulate-error-btn" class="link-btn">
+        Test error state
+      </button>
+    </div>
+
+    <!-- Loading State -->
+    <section id="loading-state" class="state-box" aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Fetching latest internship opportunities...</p>
+    </section>
+
+    <!-- Error State -->
+    <section id="error-state" class="state-box state-error" role="alert" hidden>
+      <h2>Could not load internships</h2>
+      <p id="error-message">
+        Something went wrong while fetching the internship records. Please try again.
+      </p>
+      <button type="button" id="retry-btn" class="btn btn-primary">Retry</button>
+    </section>
+
+    <!-- Empty State -->
+    <section id="empty-state" class="state-box" aria-live="polite" hidden>
+      <h2>No matching internships found</h2>
+      <p>
+        Try broadening your search keywords or resetting the domain and work-mode filters.
+      </p>
+      <button type="button" id="empty-reset-btn" class="btn btn-primary">
+        Show All Internships
+      </button>
+    </section>
+
+    <!-- Internship Cards Grid -->
+    <section aria-labelledby="listings-heading">
+      <h2 id="listings-heading" class="sr-only">Internship listings</h2>
+      <div id="cards-grid" class="cards-grid" hidden></div>
+    </section>
+  </main>
+
+  <!-- Accessible Detail Modal -->
+  <div
+    id="detail-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-card" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <span id="modal-domain" class="badge"></span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-company" class="modal-company"></p>
+        </div>
+        <button type="button" id="close-modal-btn" class="icon-btn" aria-label="Close internship details">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body">
+        <dl class="modal-meta">
+          <div><dt>Location</dt><dd id="modal-location"></dd></div>
+          <div><dt>Work Mode</dt><dd id="modal-mode"></dd></div>
+          <div><dt>Stipend</dt><dd id="modal-stipend"></dd></div>
+          <div><dt>Duration</dt><dd id="modal-duration"></dd></div>
+          <div><dt>Apply By</dt><dd id="modal-deadline"></dd></div>
+        </dl>
+        <h3>Role Overview</h3>
+        <p id="modal-description"></p>
+        <h3>Key Skills</h3>
+        <ul id="modal-skills" class="skills-list"></ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="modal-save-btn" class="btn btn-outline">Save</button>
+        <button type="button" id="modal-close-footer-btn" class="btn btn-primary">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built with semantic HTML, responsive CSS, and vanilla JavaScript — no frameworks.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
