@@ -35,4 +35,5 @@ responsive-internship-board/
 3. Open `http://localhost:8000` in your browser. *(Opening `index.html` directly also works via the built-in fallback dataset.)*
 
 ## Screenshots
-> Add your desktop and mobile screenshots here after opening the deployed preview (e.g., `screenshots/desktop.png` and `screenshots/mobile.png`).
+![Desktop View](desktop.png.png)
+![Mobile View](mobile.png.png)
